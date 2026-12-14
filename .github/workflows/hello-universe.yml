@@ -8,6 +8,10 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
     steps:
       - uses: ahmedessamelhorishy/Advanced-Github-Actions-JavaScript-Actions-GitHub@main
         with:
